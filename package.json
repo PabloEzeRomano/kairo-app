@@ -1,0 +1,34 @@
+{
+  "name": "kairo-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspace @kairo/backend dev",
+    "dev:mobile": "yarn workspace @kairo/mobile start",
+    "dev:android:clean": "yarn workspace @kairo/mobile rebuild:android",
+    "build": "yarn workspace @kairo/backend build",
+    "build:mobile": "yarn workspace @kairo/mobile build",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "clean": "yarn workspaces run clean",
+    "lint": "yarn workspaces run lint",
+    "format": "yarn workspaces run format"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "yarn": ">=1.22.0"
+  },
+  "dependencies": {
+    "expo": "~50.0.17",
+    "react": "18.2.0",
+    "react-native": "0.73.6"
+  }
+}
