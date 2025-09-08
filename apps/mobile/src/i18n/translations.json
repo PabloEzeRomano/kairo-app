@@ -1,0 +1,228 @@
+{
+  "en": {
+    "welcome": {
+      "title": "Welcome to Kairo",
+      "subtitle": "Your Personal Productivity Assistant",
+      "getStarted": "Get Started",
+      "alreadyHaveAccount": "Already have an account?",
+      "signIn": "Sign In"
+    },
+    "onboarding": {
+      "step1": {
+        "title": "Organize Your Tasks",
+        "description": "Create, manage, and track your tasks with ease"
+      },
+      "step2": {
+        "title": "AI-Powered Insights",
+        "description": "Get smart suggestions and task analysis powered by AI"
+      },
+      "step3": {
+        "title": "Premium Features",
+        "description": "Unlock advanced features with premium subscription"
+      },
+      "next": "Next",
+      "skip": "Skip",
+      "finish": "Get Started"
+    },
+    "auth": {
+      "login": "Sign In",
+      "register": "Sign Up",
+      "email": "Email",
+      "password": "Password",
+      "name": "Name",
+      "forgotPassword": "Forgot Password?",
+      "dontHaveAccount": "Don't have an account?",
+      "haveAccount": "Already have an account?",
+      "signUp": "Sign Up",
+      "signIn": "Sign In",
+      "loginSuccess": "Login successful!",
+      "registerSuccess": "Registration successful! Please sign in.",
+      "loginError": "Login failed. Please try again.",
+      "registerError": "Registration failed. Please try again."
+    },
+    "tasks": {
+      "title": "Tasks",
+      "addTask": "Add Task",
+      "completed": "Completed",
+      "pending": "Pending",
+      "priority": "Priority",
+      "dueDate": "Due Date",
+      "noTasks": "No tasks yet",
+      "createFirst": "Create your first task to get started"
+    },
+    "home": {
+      "title": "Dashboard",
+      "welcome": "Welcome back!",
+      "tasks": "Tasks",
+      "habits": "Habits",
+      "focus": "Focus Sessions",
+      "rewards": "Rewards",
+      "viewRewards": "View Rewards",
+      "earnedPoints": "You've earned 150 points this week"
+    },
+    "profile": {
+      "title": "Profile",
+      "premium": "Premium",
+      "free": "Free",
+      "upgrade": "Upgrade to Premium",
+      "settings": "Settings",
+      "logout": "Logout"
+    },
+    "settings": {
+      "title": "Settings",
+      "account": "Account",
+      "preferences": "Preferences",
+      "support": "Support",
+      "profile": "Profile",
+      "notifications": "Notifications",
+      "theme": "Theme",
+      "language": "Language",
+      "language.en": "English",
+      "language.es": "Español",
+      "helpCenter": "Help Center",
+      "about": "About",
+      "logout": "Logout",
+      "demoTitle": "🎉 Navigation Demo",
+      "demoText": "You're now in the Settings tab! The bottom tab navigation is working correctly. Try switching back to the Home tab to see the full navigation flow."
+    },
+    "common": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "loading": "Loading...",
+      "error": "Error",
+      "success": "Success",
+      "retry": "Retry",
+      "confirm": "Confirm",
+      "yes": "Yes",
+      "no": "No",
+      "close": "Close",
+      "add": "Add"
+    },
+    "tabs": {
+      "home": "Home",
+      "tasks": "Tasks",
+      "habits": "Habits",
+      "focus": "Focus",
+      "settings": "Settings"
+    },
+    "app": {
+      "name": "Kairo",
+      "tagline": "Boost your productivity"
+    }
+  },
+  "es": {
+    "welcome": {
+      "title": "Bienvenido a Kairo",
+      "subtitle": "Tu Asistente Personal de Productividad",
+      "getStarted": "Comenzar",
+      "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+      "signIn": "Iniciar Sesión"
+    },
+    "onboarding": {
+      "step1": {
+        "title": "Organiza Tus Tareas",
+        "description": "Crea, gestiona y rastrea tus tareas con facilidad"
+      },
+      "step2": {
+        "title": "Insights con IA",
+        "description": "Obtén sugerencias inteligentes y análisis de tareas con IA"
+      },
+      "step3": {
+        "title": "Características Premium",
+        "description": "Desbloquea características avanzadas con suscripción premium"
+      },
+      "next": "Siguiente",
+      "skip": "Omitir",
+      "finish": "Comenzar"
+    },
+    "auth": {
+      "login": "Iniciar Sesión",
+      "register": "Registrarse",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "name": "Nombre",
+      "forgotPassword": "¿Olvidaste tu contraseña?",
+      "dontHaveAccount": "¿No tienes una cuenta?",
+      "haveAccount": "¿Ya tienes una cuenta?",
+      "signUp": "Registrarse",
+      "signIn": "Iniciar Sesión",
+      "loginSuccess": "¡Inicio de sesión exitoso!",
+      "registerSuccess": "¡Registro exitoso! Por favor inicia sesión.",
+      "loginError": "Error al iniciar sesión. Inténtalo de nuevo.",
+      "registerError": "Error al registrarse. Inténtalo de nuevo."
+    },
+    "tasks": {
+      "title": "Tareas",
+      "addTask": "Agregar Tarea",
+      "completed": "Completadas",
+      "pending": "Pendientes",
+      "priority": "Prioridad",
+      "dueDate": "Fecha de Vencimiento",
+      "noTasks": "Aún no hay tareas",
+      "createFirst": "Crea tu primera tarea para comenzar"
+    },
+    "home": {
+      "title": "Panel de Control",
+      "welcome": "¡Bienvenido de vuelta!",
+      "tasks": "Tareas",
+      "habits": "Hábitos",
+      "focus": "Sesiones de Enfoque",
+      "rewards": "Recompensas",
+      "viewRewards": "Ver Recompensas",
+      "earnedPoints": "Has ganado 150 puntos esta semana"
+    },
+    "profile": {
+      "title": "Perfil",
+      "premium": "Premium",
+      "free": "Gratis",
+      "upgrade": "Actualizar a Premium",
+      "settings": "Configuración",
+      "logout": "Cerrar Sesión"
+    },
+    "settings": {
+      "title": "Configuración",
+      "account": "Cuenta",
+      "preferences": "Preferencias",
+      "support": "Soporte",
+      "profile": "Perfil",
+      "notifications": "Notificaciones",
+      "theme": "Tema",
+      "language": "Idioma",
+      "language.en": "English",
+      "language.es": "Español",
+      "helpCenter": "Centro de Ayuda",
+      "about": "Acerca de",
+      "logout": "Cerrar Sesión",
+      "demoTitle": "🎉 Demo de Navegación",
+      "demoText": "¡Ahora estás en la pestaña de Configuración! La navegación por pestañas inferiores está funcionando correctamente. Intenta cambiar de vuelta a la pestaña de Inicio para ver el flujo completo de navegación."
+    },
+    "common": {
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "delete": "Eliminar",
+      "edit": "Editar",
+      "loading": "Cargando...",
+      "error": "Error",
+      "success": "Éxito",
+      "retry": "Reintentar",
+      "confirm": "Confirmar",
+      "yes": "Sí",
+      "no": "No",
+      "close": "Cerrar",
+      "add": "Agregar"
+    },
+    "tabs": {
+      "home": "Inicio",
+      "tasks": "Tareas",
+      "habits": "Hábitos",
+      "focus": "Enfoque",
+      "settings": "Configuración"
+    },
+    "app": {
+      "name": "Kairo",
+      "tagline": "Impulsa tu productividad"
+    }
+  }
+}
